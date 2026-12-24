@@ -6,7 +6,7 @@ Kumpulan rilis resmi aplikasi Android & PWA buatan **Ansor.studio** (Developer W
 
 | No | Nama Aplikasi | Versi | Deskripsi | Link Unduhan |
 |---|---|---|---|---|
-| 1 | **Iuran & Kas RT** | `v1.1.1` | Aplikasi manajemen iuran wajib, iuran tambahan, buku kas, struktur pengurus RT, pengingat WA & laporan PDF (Multi-RT Online). | [Unduh v1.1.1](https://github.com/angga2103/ansor-studio-apps/releases/tag/iuran-kas-rt-v1.1.1) |
+| 1 | **Iuran & Kas RT** | `v1.1.2` | Aplikasi manajemen iuran wajib, iuran tambahan, buku kas, struktur pengurus RT, pengingat WA & laporan PDF (Multi-RT Online). | [Unduh v1.1.2](https://github.com/angga2103/ansor-studio-apps/releases/tag/iuran-kas-rt-v1.1.2) |
 | 2 | **KasirToko Admin** | `v2.7.0` | Aplikasi kasir UMKM, stok, multi-HP, cetak struk thermal, dan laporan penjualan. | [Unduh v2.7.0](https://github.com/angga2103/ansor-studio-apps/releases/tag/kasirtoko-v2.7.0) |
 | 3 | **KasirToko Sales** | `v1.0.0` | Aplikasi pendamping tim sales untuk order & distribusi toko. | [Unduh v1.0.0](https://github.com/angga2103/ansor-studio-apps/releases/tag/kasirtoko-sales-v1.0.0) |
 | 4 | **UMKM Kasir Cepat** | `v1.3.10` | Aplikasi kasir ringan & cepat untuk pelaku usaha UMKM. | [Unduh v1.3.10](https://github.com/angga2103/ansor-studio-apps/releases/tag/umkmkasir-v1.3.10) |
