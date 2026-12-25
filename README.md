@@ -14,6 +14,7 @@ Kumpulan rilis resmi aplikasi Android & PWA buatan **Ansor.studio** (Developer W
 | 6 | **Markaz Laundry** | `latest` | Aplikasi manajemen transaksi & nota usaha laundry. | [Unduh Terbaru](https://github.com/angga2103/ansor-studio-apps/releases/tag/markazloundry-latest) |
 | 7 | **Daily Tracker Muslim** | `v1.0.7` | Aplikasi pencatat ibadah & aktivitas harian Muslim. | [Unduh v1.0.7](https://github.com/angga2103/ansor-studio-apps/releases/tag/dailytrackermuslim-v1.0.7) |
 | 8 | **Nota Petani** | `v2.0.7` | Aplikasi pencatatan nota hasil panen & transaksi petani. | [Unduh v2.0.7](https://github.com/angga2103/ansor-studio-apps/releases/tag/notapetani-v2.0.7) |
+| 9 | **TaniPintar Hortikultura** | `v1.0.0` | Aplikasi pedoman petani hortikultura: jadwal SOP semai-panen, cuaca GPS tadah hujan & jendela semprot, buku pedoman ilmiah offline, Dokter Tanaman AI, & pembukuan tani. | [Unduh v1.0.0](https://github.com/angga2103/ansor-studio-apps/releases/tag/tanipintar-v1.0.0) |
 
 ---
 
